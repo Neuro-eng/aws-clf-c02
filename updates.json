@@ -1,33 +1,45 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "items": [
+  {
+   "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+   "date": "2026-12-02",
+   "domain": "Technology"
+  },
+  {
+   "title": "AWS Ops Agent integrates with Well-Architected optimization",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
+   "date": "2026-12-02",
+   "domain": "Cloud Concepts"
+  },
+  {
+   "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
+   "date": "2026-12-02",
+   "domain": "Technology"
+  },
+  {
+   "title": "Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/",
+   "date": "2026-12-02",
+   "domain": "Technology"
+  },
+  {
+   "title": "Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/",
+   "date": "2026-12-02",
+   "domain": "Technology"
+  },
+  {
+   "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
+   "date": "2026-12-02",
+   "domain": "Cloud Concepts"
+  },
   {
    "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
-   "date": "2026-12-01",
-   "domain": "Technology"
-  },
-  {
-   "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
-   "date": "2026-12-01",
-   "domain": "Technology"
-  },
-  {
-   "title": "Amazon Bedrock AgentCore runtime now supports Strands Box",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
-   "date": "2026-12-01",
-   "domain": "Technology"
-  },
-  {
-   "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
-   "date": "2026-12-01",
-   "domain": "Technology"
-  },
-  {
-   "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
    "date": "2026-12-01",
    "domain": "Technology"
   },

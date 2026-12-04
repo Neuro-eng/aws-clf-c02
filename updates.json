@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "items": [
   {
    "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
@@ -8,16 +8,16 @@
    "domain": "Technology"
   },
   {
-   "title": "AWS Ops Agent integrates with Well-Architected optimization",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
-   "date": "2026-12-02",
-   "domain": "Cloud Concepts"
-  },
-  {
    "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
    "date": "2026-12-02",
    "domain": "Technology"
+  },
+  {
+   "title": "AWS Ops Agent integrates with Well-Architected optimization",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
+   "date": "2026-12-02",
+   "domain": "Cloud Concepts"
   },
   {
    "title": "Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)",

@@ -1,11 +1,23 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "items": [
+  {
+   "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+   "date": "2026-12-04",
+   "domain": "Technology"
+  },
   {
    "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
    "date": "2026-12-02",
    "domain": "Technology"
+  },
+  {
+   "title": "AWS Ops Agent integrates with Well-Architected optimization",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
+   "date": "2026-12-02",
+   "domain": "Cloud Concepts"
   },
   {
    "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
@@ -14,8 +26,8 @@
    "domain": "Technology"
   },
   {
-   "title": "AWS Ops Agent integrates with Well-Architected optimization",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
+   "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
    "date": "2026-12-02",
    "domain": "Cloud Concepts"
   },
@@ -29,18 +41,6 @@
    "title": "Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/",
    "date": "2026-12-02",
-   "domain": "Technology"
-  },
-  {
-   "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
-   "date": "2026-12-02",
-   "domain": "Cloud Concepts"
-  },
-  {
-   "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
-   "date": "2026-12-01",
    "domain": "Technology"
   },
   {

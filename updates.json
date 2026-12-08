@@ -1,16 +1,58 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "items": [
+  {
+   "title": "AWS Direct Connect announces new location near Columbus, Ohio",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/",
+   "date": "2026-12-07",
+   "domain": "Technology"
+  },
+  {
+   "title": "AWS HealthOmics introduces custom S3 prefixes for run outputs",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-custom-output-prefixes/",
+   "date": "2026-12-07",
+   "domain": "Technology"
+  },
+  {
+   "title": "Introducing the new Amazon Bedrock console",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
+   "date": "2026-12-07",
+   "domain": "Technology"
+  },
+  {
+   "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
+   "date": "2026-12-07",
+   "domain": "Technology"
+  },
+  {
+   "title": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/",
+   "date": "2026-12-07",
+   "domain": "Cloud Concepts"
+  },
+  {
+   "title": "AWS Free Tier adds new ways to earn credits with AWS Amplify and Amazon DynamoDB",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/free-tier-credits-amplify-dynamodb/",
+   "date": "2026-12-07",
+   "domain": "Billing"
+  },
+  {
+   "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (New Zealand) region",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-new-zealand/",
+   "date": "2026-12-07",
+   "domain": "Cloud Concepts"
+  },
+  {
+   "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
+   "date": "2026-12-07",
+   "domain": "Cloud Concepts"
+  },
   {
    "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
    "date": "2026-12-04",
-   "domain": "Technology"
-  },
-  {
-   "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
-   "date": "2026-12-02",
    "domain": "Technology"
   },
   {
@@ -20,28 +62,10 @@
    "domain": "Cloud Concepts"
   },
   {
-   "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
-   "date": "2026-12-02",
-   "domain": "Technology"
-  },
-  {
    "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
    "date": "2026-12-02",
    "domain": "Cloud Concepts"
-  },
-  {
-   "title": "Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/",
-   "date": "2026-12-02",
-   "domain": "Technology"
-  },
-  {
-   "title": "Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/",
-   "date": "2026-12-02",
-   "domain": "Technology"
   },
   {
    "title": "AWS announces AI cost governance in AWS Billing and Cost Management",
@@ -56,20 +80,8 @@
    "domain": "Security"
   },
   {
-   "title": "Amazon EBS now supports multi-Availability Zone volumes",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes",
-   "date": "2026-11-30",
-   "domain": "Cloud Concepts"
-  },
-  {
    "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/",
-   "date": "2026-11-29",
-   "domain": "Security"
-  },
-  {
-   "title": "AWS announces the public preview of AWS IAM Credential Broker",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/",
    "date": "2026-11-29",
    "domain": "Security"
   }

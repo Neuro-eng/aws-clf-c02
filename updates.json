@@ -1,28 +1,34 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "items": [
   {
-   "title": "AWS Direct Connect announces new location near Columbus, Ohio",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/",
-   "date": "2026-12-07",
+   "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
+   "date": "2026-12-08",
    "domain": "Technology"
   },
   {
-   "title": "AWS HealthOmics introduces custom S3 prefixes for run outputs",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-custom-output-prefixes/",
-   "date": "2026-12-07",
+   "title": "Amazon S3 Tables now support up to 100,000 tables per table bucket",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/",
+   "date": "2026-12-08",
    "domain": "Technology"
   },
   {
-   "title": "Introducing the new Amazon Bedrock console",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
-   "date": "2026-12-07",
+   "title": "Amazon Aurora DSQL previews always-online upgrade to MVR 2026.1",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview/",
+   "date": "2026-12-08",
    "domain": "Technology"
   },
   {
-   "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
-   "date": "2026-12-07",
+   "title": "Amazon RDS for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds/",
+   "date": "2026-12-08",
+   "domain": "Technology"
+  },
+  {
+   "title": "Amazon Aurora now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/",
+   "date": "2026-12-08",
    "domain": "Technology"
   },
   {
@@ -38,22 +44,16 @@
    "domain": "Billing"
   },
   {
-   "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (New Zealand) region",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-new-zealand/",
-   "date": "2026-12-07",
-   "domain": "Cloud Concepts"
-  },
-  {
    "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
    "date": "2026-12-07",
    "domain": "Cloud Concepts"
   },
   {
-   "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
-   "date": "2026-12-04",
-   "domain": "Technology"
+   "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (New Zealand) region",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-new-zealand/",
+   "date": "2026-12-07",
+   "domain": "Cloud Concepts"
   },
   {
    "title": "AWS Ops Agent integrates with Well-Architected optimization",

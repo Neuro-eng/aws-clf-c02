@@ -1,33 +1,39 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "items": [
+  {
+   "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
+   "date": "2026-12-09",
+   "domain": "Technology"
+  },
+  {
+   "title": "AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/",
+   "date": "2026-12-09",
+   "domain": "Security"
+  },
+  {
+   "title": "Amazon RDS for SQL Server supports BYOM major version upgrade and Developer Edition snapshot restore",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/",
+   "date": "2026-12-09",
+   "domain": "Technology"
+  },
+  {
+   "title": "Amazon EKS Cluster Insights now provides CA rotation worker node status",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/",
+   "date": "2026-12-09",
+   "domain": "Technology"
+  },
+  {
+   "title": "AWS Direct Connect announces maintenance signaling BGP communities",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
+   "date": "2026-12-09",
+   "domain": "Technology"
+  },
   {
    "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
-   "date": "2026-12-08",
-   "domain": "Technology"
-  },
-  {
-   "title": "Amazon S3 Tables now support up to 100,000 tables per table bucket",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/",
-   "date": "2026-12-08",
-   "domain": "Technology"
-  },
-  {
-   "title": "Amazon Aurora DSQL previews always-online upgrade to MVR 2026.1",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview/",
-   "date": "2026-12-08",
-   "domain": "Technology"
-  },
-  {
-   "title": "Amazon RDS for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds/",
-   "date": "2026-12-08",
-   "domain": "Technology"
-  },
-  {
-   "title": "Amazon Aurora now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/",
    "date": "2026-12-08",
    "domain": "Technology"
   },
@@ -77,12 +83,6 @@
    "title": "AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
    "date": "2026-12-01",
-   "domain": "Security"
-  },
-  {
-   "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/",
-   "date": "2026-11-29",
    "domain": "Security"
   }
  ]

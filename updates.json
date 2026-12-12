@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "items": [
+  {
+   "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+   "date": "2026-12-11",
+   "domain": "Technology"
+  },
+  {
+   "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+   "date": "2026-12-11",
+   "domain": "Technology"
+  },
   {
    "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
@@ -12,6 +24,18 @@
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
    "date": "2026-12-11",
    "domain": "Technology"
+  },
+  {
+   "title": "AWS Sign-In now supports interface VPC endpoints in AWS GovCloud (US) Regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/",
+   "date": "2026-12-11",
+   "domain": "Cloud Concepts"
+  },
+  {
+   "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
+   "date": "2026-12-11",
+   "domain": "Security"
   },
   {
    "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
@@ -38,20 +62,8 @@
    "domain": "Cloud Concepts"
   },
   {
-   "title": "Amazon Aurora DSQL now supports point-in-time recovery",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/",
-   "date": "2026-12-10",
-   "domain": "Technology"
-  },
-  {
    "title": "Route 53 Resolver endpoints is now  available on Second Generation Outpost",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
-   "date": "2026-12-10",
-   "domain": "Technology"
-  },
-  {
-   "title": "Amazon CloudFront VPC origins now support NLBs with TLS listeners",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-cloudfront-vpc-origins-nlb-tls/",
    "date": "2026-12-10",
    "domain": "Technology"
   },
@@ -60,12 +72,6 @@
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/",
    "date": "2026-12-09",
    "domain": "Security"
-  },
-  {
-   "title": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/",
-   "date": "2026-12-07",
-   "domain": "Cloud Concepts"
   },
   {
    "title": "AWS Free Tier adds new ways to earn credits with AWS Amplify and Amazon DynamoDB",

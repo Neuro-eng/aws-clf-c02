@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "items": [
+  {
+   "title": "Amazon Connect Customer now supports automated evaluations in two new AWS Regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/",
+   "date": "2026-12-15",
+   "domain": "Cloud Concepts"
+  },
+  {
+   "title": "AWS Direct Connect announces new location near Santiago, Chile",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-santiago-scala/",
+   "date": "2026-12-15",
+   "domain": "Technology"
+  },
+  {
+   "title": "AWS Deadline Cloud now supports multi-region fleets",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-multi-region-fleets/",
+   "date": "2026-12-15",
+   "domain": "Cloud Concepts"
+  },
+  {
+   "title": "AWS Cost Categories now supports Amazon Bedrock product attributes",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/",
+   "date": "2026-12-15",
+   "domain": "Technology"
+  },
+  {
+   "title": "Amazon Bedrock now supports Claude Haiku 5.5 through India geographic cross-Region inference",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/",
+   "date": "2026-12-15",
+   "domain": "Cloud Concepts"
+  },
+  {
+   "title": "Amazon OpenSearch Service multi-region failover expands to the AWS GovCloud (US) Regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/opensearch-multi-region-failover-us/",
+   "date": "2026-12-15",
+   "domain": "Cloud Concepts"
+  },
+  {
+   "title": "Amazon EKS now publishes cluster lifecycle events to Amazon EventBridge",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-eks-event-notifications-eventbridge/",
+   "date": "2026-12-14",
+   "domain": "Technology"
+  },
+  {
+   "title": "AWS Billing and Cost Management now delivers your cost and usage data sooner",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/14/cost-data-delivery-preference/",
+   "date": "2026-12-14",
+   "domain": "Billing"
+  },
+  {
+   "title": "Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
+   "date": "2026-12-14",
+   "domain": "Security"
+  },
   {
    "title": "Amazon DynamoDB global tables with multi-Region strong consistency now support converting single-Region tables with data",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/",
@@ -8,64 +62,28 @@
    "domain": "Cloud Concepts"
   },
   {
-   "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
-   "date": "2026-12-11",
+   "title": "AWS CodeBuild now supports Lambda MicroVM compute",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/",
+   "date": "2026-12-14",
    "domain": "Technology"
   },
   {
-   "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
-   "date": "2026-12-11",
+   "title": "The AWS assistant now provides general guidance to AWS Management Console users without IAM permissions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions/",
+   "date": "2026-12-14",
+   "domain": "Security"
+  },
+  {
+   "title": "Amazon EKS Auto Mode now supports custom CoreDNS configuration",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-auto-mode-custom-coredns/",
+   "date": "2026-12-14",
    "domain": "Technology"
-  },
-  {
-   "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
-   "date": "2026-12-11",
-   "domain": "Cloud Concepts"
-  },
-  {
-   "title": "Amazon S3 Vectors now supports server access logging",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
-   "date": "2026-12-11",
-   "domain": "Technology"
-  },
-  {
-   "title": "AWS Sign-In now supports interface VPC endpoints in AWS GovCloud (US) Regions",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/",
-   "date": "2026-12-11",
-   "domain": "Cloud Concepts"
   },
   {
    "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
    "date": "2026-12-11",
    "domain": "Security"
-  },
-  {
-   "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
-   "date": "2026-12-10",
-   "domain": "Technology"
-  },
-  {
-   "title": "AWS Quick is now available in the South America (São Paulo) Region",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/",
-   "date": "2026-12-10",
-   "domain": "Cloud Concepts"
-  },
-  {
-   "title": "AWS Quick is now available in the Asia Pacific (Mumbai) Region",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/",
-   "date": "2026-12-10",
-   "domain": "Cloud Concepts"
-  },
-  {
-   "title": "Route 53 Resolver endpoints is now  available on Second Generation Outpost",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
-   "date": "2026-12-10",
-   "domain": "Technology"
   },
   {
    "title": "AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager",
@@ -77,12 +95,6 @@
    "title": "AWS Free Tier adds new ways to earn credits with AWS Amplify and Amazon DynamoDB",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/free-tier-credits-amplify-dynamodb/",
    "date": "2026-12-07",
-   "domain": "Billing"
-  },
-  {
-   "title": "AWS announces AI cost governance in AWS Billing and Cost Management",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance/",
-   "date": "2026-12-01",
    "domain": "Billing"
   }
  ]

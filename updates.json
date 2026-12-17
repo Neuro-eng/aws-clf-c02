@@ -1,11 +1,65 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "items": [
   {
-   "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
-   "date": "2026-12-15",
+   "title": "Amazon Aurora DSQL now supports savepoints",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
+   "date": "2026-12-16",
    "domain": "Technology"
+  },
+  {
+   "title": "Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/",
+   "date": "2026-12-16",
+   "domain": "Technology"
+  },
+  {
+   "title": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
+   "date": "2026-12-16",
+   "domain": "Cloud Concepts"
+  },
+  {
+   "title": "Amazon RDS for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mariadb-community-versions/",
+   "date": "2026-12-16",
+   "domain": "Technology"
+  },
+  {
+   "title": "Amazon ElastiCache now supports Valkey 9.2",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-elasticache-valkey-9-2/",
+   "date": "2026-12-16",
+   "domain": "Technology"
+  },
+  {
+   "title": "Amazon RDS simplifies encryption changes and cross-account snapshot restores",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-simplifies-encryption-changes-cross-account-snapshot-restores/",
+   "date": "2026-12-16",
+   "domain": "Technology"
+  },
+  {
+   "title": "AWS Security Hub now includes core capabilities at no additional charge",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
+   "date": "2026-12-16",
+   "domain": "Security"
+  },
+  {
+   "title": "AWS IAM Identity Center now supports multiple external identity providers",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
+   "date": "2026-12-16",
+   "domain": "Security"
+  },
+  {
+   "title": "Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/",
+   "date": "2026-12-16",
+   "domain": "Cloud Concepts"
+  },
+  {
+   "title": "AWS Quick extends trusted identity propagation to IAM-federated users",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users/",
+   "date": "2026-12-15",
+   "domain": "Security"
   },
   {
    "title": "Amazon Connect Customer now supports automated evaluations in two new AWS Regions",
@@ -14,44 +68,14 @@
    "domain": "Cloud Concepts"
   },
   {
-   "title": "AWS Direct Connect announces new location near Santiago, Chile",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-santiago-scala/",
-   "date": "2026-12-15",
-   "domain": "Technology"
-  },
-  {
    "title": "AWS Deadline Cloud now supports multi-region fleets",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-multi-region-fleets/",
    "date": "2026-12-15",
    "domain": "Cloud Concepts"
   },
   {
-   "title": "AWS Cost Categories now supports Amazon Bedrock product attributes",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/",
-   "date": "2026-12-15",
-   "domain": "Technology"
-  },
-  {
    "title": "Amazon Bedrock now supports Claude Haiku 5.5 through India geographic cross-Region inference",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/",
-   "date": "2026-12-15",
-   "domain": "Cloud Concepts"
-  },
-  {
-   "title": "Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-lustre-cloudwatch-metrics/",
-   "date": "2026-12-15",
-   "domain": "Technology"
-  },
-  {
-   "title": "Amazon VPC Flow Logs adds support for AWS Transit Gateway NAT, routing policy, and firewall context",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-flow-logs-tgw-nat-routing-firewall/",
-   "date": "2026-12-15",
-   "domain": "Technology"
-  },
-  {
-   "title": "Amazon OpenSearch Service multi-region failover expands to the AWS GovCloud (US) Regions",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/opensearch-multi-region-failover-us/",
    "date": "2026-12-15",
    "domain": "Cloud Concepts"
   },
@@ -68,34 +92,10 @@
    "domain": "Security"
   },
   {
-   "title": "Amazon DynamoDB global tables with multi-Region strong consistency now support converting single-Region tables with data",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/",
-   "date": "2026-12-14",
-   "domain": "Cloud Concepts"
-  },
-  {
    "title": "The AWS assistant now provides general guidance to AWS Management Console users without IAM permissions",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions/",
    "date": "2026-12-14",
    "domain": "Security"
-  },
-  {
-   "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
-   "date": "2026-12-11",
-   "domain": "Security"
-  },
-  {
-   "title": "AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/",
-   "date": "2026-12-09",
-   "domain": "Security"
-  },
-  {
-   "title": "AWS Free Tier adds new ways to earn credits with AWS Amplify and Amazon DynamoDB",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/free-tier-credits-amplify-dynamodb/",
-   "date": "2026-12-07",
-   "domain": "Billing"
   }
  ]
 }

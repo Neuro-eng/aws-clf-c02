@@ -1,17 +1,65 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "items": [
   {
-   "title": "Amazon Aurora DSQL now supports savepoints",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
-   "date": "2026-12-16",
+   "title": "AWS CloudFormation introduces stack alias to simplify stack renaming",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
+   "date": "2026-12-17",
    "domain": "Technology"
   },
   {
-   "title": "Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/",
-   "date": "2026-12-16",
+   "title": "Amazon CloudWatch now supports AWS Config configuration items",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
+   "date": "2026-12-17",
+   "domain": "Security"
+  },
+  {
+   "title": "Amazon S3 server access logs now support field selection through Amazon CloudWatch",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch",
+   "date": "2026-12-17",
    "domain": "Technology"
+  },
+  {
+   "title": "Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview",
+   "date": "2026-12-17",
+   "domain": "Technology"
+  },
+  {
+   "title": "AWS User Experience Customization is now available in the AWS GovCloud (US) Regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-uxc-aws-regions-aws-govcloud-us",
+   "date": "2026-12-17",
+   "domain": "Cloud Concepts"
+  },
+  {
+   "title": "Amazon EC2 C9g, C9gd, M9g, and M9gd instances are now available in AWS Asia Pacific (Mumbai) region",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/",
+   "date": "2026-12-17",
+   "domain": "Cloud Concepts"
+  },
+  {
+   "title": "Amazon RDS for Db2 now supports CloudWatch Database Insights",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights",
+   "date": "2026-12-17",
+   "domain": "Technology"
+  },
+  {
+   "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
+   "date": "2026-12-17",
+   "domain": "Technology"
+  },
+  {
+   "title": "AWS WAF now detects Agentic Offensive Framework infrastructure",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/",
+   "date": "2026-12-17",
+   "domain": "Security"
+  },
+  {
+   "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (Thailand) region",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-thailand/",
+   "date": "2026-12-16",
+   "domain": "Cloud Concepts"
   },
   {
    "title": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
@@ -20,22 +68,10 @@
    "domain": "Cloud Concepts"
   },
   {
-   "title": "Amazon RDS for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mariadb-community-versions/",
+   "title": "Amazon MSK Replicator is now available in AWS European Sovereign Cloud (Germany) region",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-replicator-additional-aws-region-european-sovereign-cloud",
    "date": "2026-12-16",
-   "domain": "Technology"
-  },
-  {
-   "title": "Amazon ElastiCache now supports Valkey 9.2",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-elasticache-valkey-9-2/",
-   "date": "2026-12-16",
-   "domain": "Technology"
-  },
-  {
-   "title": "Amazon RDS simplifies encryption changes and cross-account snapshot restores",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-simplifies-encryption-changes-cross-account-snapshot-restores/",
-   "date": "2026-12-16",
-   "domain": "Technology"
+   "domain": "Cloud Concepts"
   },
   {
    "title": "AWS Security Hub now includes core capabilities at no additional charge",
@@ -50,52 +86,16 @@
    "domain": "Security"
   },
   {
-   "title": "Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/",
-   "date": "2026-12-16",
-   "domain": "Cloud Concepts"
-  },
-  {
    "title": "AWS Quick extends trusted identity propagation to IAM-federated users",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users/",
    "date": "2026-12-15",
    "domain": "Security"
   },
   {
-   "title": "Amazon Connect Customer now supports automated evaluations in two new AWS Regions",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/",
-   "date": "2026-12-15",
-   "domain": "Cloud Concepts"
-  },
-  {
-   "title": "AWS Deadline Cloud now supports multi-region fleets",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-multi-region-fleets/",
-   "date": "2026-12-15",
-   "domain": "Cloud Concepts"
-  },
-  {
-   "title": "Amazon Bedrock now supports Claude Haiku 5.5 through India geographic cross-Region inference",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/",
-   "date": "2026-12-15",
-   "domain": "Cloud Concepts"
-  },
-  {
    "title": "AWS Billing and Cost Management now delivers your cost and usage data sooner",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/14/cost-data-delivery-preference/",
    "date": "2026-12-14",
    "domain": "Billing"
-  },
-  {
-   "title": "Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
-   "date": "2026-12-14",
-   "domain": "Security"
-  },
-  {
-   "title": "The AWS assistant now provides general guidance to AWS Management Console users without IAM permissions",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions/",
-   "date": "2026-12-14",
-   "domain": "Security"
   }
  ]
 }

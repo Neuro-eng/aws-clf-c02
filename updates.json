@@ -1,11 +1,71 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "items": [
   {
-   "title": "AWS CloudFormation introduces stack alias to simplify stack renaming",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
-   "date": "2026-12-17",
+   "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+   "date": "2026-12-18",
+   "domain": "Cloud Concepts"
+  },
+  {
+   "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
+   "date": "2026-12-18",
+   "domain": "Cloud Concepts"
+  },
+  {
+   "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
+   "date": "2026-12-18",
    "domain": "Technology"
+  },
+  {
+   "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
+   "date": "2026-12-18",
+   "domain": "Cloud Concepts"
+  },
+  {
+   "title": "Amazon EC2 G7 instances now available in additional Regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
+   "date": "2026-12-18",
+   "domain": "Cloud Concepts"
+  },
+  {
+   "title": "AWS Lambda durable functions now supports stopping executions in bulk",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
+   "date": "2026-12-18",
+   "domain": "Technology"
+  },
+  {
+   "title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
+   "date": "2026-12-18",
+   "domain": "Cloud Concepts"
+  },
+  {
+   "title": "Amazon RDS for Db2 now supports major version upgrades to Db2 12.1",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade",
+   "date": "2026-12-18",
+   "domain": "Technology"
+  },
+  {
+   "title": "Amazon VPC IPAM policies now support Network Load Balancers",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
+   "date": "2026-12-18",
+   "domain": "Technology"
+  },
+  {
+   "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
+   "date": "2026-12-18",
+   "domain": "Technology"
+  },
+  {
+   "title": "AWS WAF introduces granular IP category labels for anonymization sources",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+   "date": "2026-12-18",
+   "domain": "Security"
   },
   {
    "title": "Amazon CloudWatch now supports AWS Config configuration items",
@@ -14,64 +74,10 @@
    "domain": "Security"
   },
   {
-   "title": "Amazon S3 server access logs now support field selection through Amazon CloudWatch",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch",
-   "date": "2026-12-17",
-   "domain": "Technology"
-  },
-  {
-   "title": "Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview",
-   "date": "2026-12-17",
-   "domain": "Technology"
-  },
-  {
-   "title": "AWS User Experience Customization is now available in the AWS GovCloud (US) Regions",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-uxc-aws-regions-aws-govcloud-us",
-   "date": "2026-12-17",
-   "domain": "Cloud Concepts"
-  },
-  {
-   "title": "Amazon EC2 C9g, C9gd, M9g, and M9gd instances are now available in AWS Asia Pacific (Mumbai) region",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/",
-   "date": "2026-12-17",
-   "domain": "Cloud Concepts"
-  },
-  {
-   "title": "Amazon RDS for Db2 now supports CloudWatch Database Insights",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights",
-   "date": "2026-12-17",
-   "domain": "Technology"
-  },
-  {
-   "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
-   "date": "2026-12-17",
-   "domain": "Technology"
-  },
-  {
    "title": "AWS WAF now detects Agentic Offensive Framework infrastructure",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/",
    "date": "2026-12-17",
    "domain": "Security"
-  },
-  {
-   "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (Thailand) region",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-thailand/",
-   "date": "2026-12-16",
-   "domain": "Cloud Concepts"
-  },
-  {
-   "title": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
-   "date": "2026-12-16",
-   "domain": "Cloud Concepts"
-  },
-  {
-   "title": "Amazon MSK Replicator is now available in AWS European Sovereign Cloud (Germany) region",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-replicator-additional-aws-region-european-sovereign-cloud",
-   "date": "2026-12-16",
-   "domain": "Cloud Concepts"
   },
   {
    "title": "AWS Security Hub now includes core capabilities at no additional charge",
@@ -83,12 +89,6 @@
    "title": "AWS IAM Identity Center now supports multiple external identity providers",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
    "date": "2026-12-16",
-   "domain": "Security"
-  },
-  {
-   "title": "AWS Quick extends trusted identity propagation to IAM-federated users",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users/",
-   "date": "2026-12-15",
    "domain": "Security"
   },
   {

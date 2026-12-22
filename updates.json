@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "items": [
+  {
+   "title": "Amazon VPC now supports custom rule limits for individual security groups",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
+   "date": "2026-12-21",
+   "domain": "Technology"
+  },
+  {
+   "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
+   "date": "2026-12-21",
+   "domain": "Technology"
+  },
+  {
+   "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
+   "date": "2026-12-21",
+   "domain": "Technology"
+  },
+  {
+   "title": "AWS Storage Gateway now supports LDAPS for Active Directory on S3 File Gateway",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/storage-gateway-ldaps-s3-file-gateway/",
+   "date": "2026-12-21",
+   "domain": "Technology"
+  },
+  {
+   "title": "Amazon SQS now supports up to 100 message attributes",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-sqs-100-message-attributes/",
+   "date": "2026-12-21",
+   "domain": "Technology"
+  },
   {
    "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
@@ -12,12 +42,6 @@
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
    "date": "2026-12-18",
    "domain": "Cloud Concepts"
-  },
-  {
-   "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
-   "date": "2026-12-18",
-   "domain": "Technology"
   },
   {
    "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
@@ -32,38 +56,20 @@
    "domain": "Cloud Concepts"
   },
   {
-   "title": "AWS Lambda durable functions now supports stopping executions in bulk",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
-   "date": "2026-12-18",
-   "domain": "Technology"
-  },
-  {
    "title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
    "date": "2026-12-18",
    "domain": "Cloud Concepts"
   },
   {
-   "title": "Amazon RDS for Db2 now supports major version upgrades to Db2 12.1",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade",
-   "date": "2026-12-18",
-   "domain": "Technology"
-  },
-  {
-   "title": "Amazon VPC IPAM policies now support Network Load Balancers",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
-   "date": "2026-12-18",
-   "domain": "Technology"
-  },
-  {
-   "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
-   "date": "2026-12-18",
-   "domain": "Technology"
-  },
-  {
    "title": "AWS WAF introduces granular IP category labels for anonymization sources",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+   "date": "2026-12-18",
+   "domain": "Security"
+  },
+  {
+   "title": "AWS IAM Identity Center now supports disabling and enabling users through the Identity Store API",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-store-disable-enable-users/",
    "date": "2026-12-18",
    "domain": "Security"
   },
@@ -82,12 +88,6 @@
   {
    "title": "AWS Security Hub now includes core capabilities at no additional charge",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
-   "date": "2026-12-16",
-   "domain": "Security"
-  },
-  {
-   "title": "AWS IAM Identity Center now supports multiple external identity providers",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
    "date": "2026-12-16",
    "domain": "Security"
   },

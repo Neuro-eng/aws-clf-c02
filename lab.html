@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CLF-C02 Memory and Mock Lab</title>
+<meta name="claude:search" content="A study page for the AWS Cloud Practitioner CLF-C02 exam with a memory routine, mnemonics, a 30-day plan and a timed 20-question scenario mock. Missed questions come back for spaced review.">
+<style>
+:root{--bg:#f3f6fb;--card:#fff;--ink:#172238;--mute:#56627a;--line:#cfd8e8;--acc:#2b50c8;--ok:#17734a;--no:#b02a37;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101828;--card:#1a2438;--ink:#e8edf8;--mute:#a7b3cc;--line:#344260;--acc:#8fa8ff;--ok:#66d19e;--no:#ff8b95;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#101828;--card:#1a2438;--ink:#e8edf8;--mute:#a7b3cc;--line:#344260;--acc:#8fa8ff;--ok:#66d19e;--no:#ff8b95;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{max-width:44rem;margin:auto;padding:1.25rem}
+h1{line-height:1.15}h2{margin-top:2.2rem}
+li{margin:.35rem 0}
+fieldset,.box{background:var(--card);border:1px solid var(--line);border-radius:8px;margin:0 0 1rem;padding:1rem}
+legend{font-weight:600;float:left;width:100%;padding:0;margin-bottom:.5rem}
+label{display:block;clear:both;padding:.3rem 0}
+button{font:inherit;padding:.6rem 1rem;border:0;border-radius:6px;background:var(--acc);color:var(--bg);cursor:pointer;margin:0 .4rem .5rem 0}
+#bar{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:.5rem 0;font-weight:600}
+.ok{color:var(--ok)}.no{color:var(--no)}small{color:var(--mute)}
+</style></head><body><main>
+<h1>CLF-C02 memory and mock lab</h1>
+<p><a href="index.html">Back to the study plan</a> <small id="guide"></small></p>
+<p>Read a topic once, then spend most of your time pulling it out of your memory.</p>
+
+<h2>Daily memory loop</h2>
+<ol>
+<li><b>Recall first (10 min).</b> On a blank page, write yesterday’s topic. Then check the gaps.</li>
+<li><b>Learn (30 min).</b> One topic. Draw it as a picture, for example a VPC with its subnets and gateways.</li>
+<li><b>Explain (10 min).</b> Teach it aloud in simple words and say why each service fits.</li>
+<li><b>Mix (30 min).</b> Practice today’s topic with older ones, so you learn to tell them apart.</li>
+<li><b>Review misses (10 min)</b> after 1, 3, 7 and 14 days.</li>
+<li><b>Sleep 7–9 hours.</b> Memory is consolidated during sleep. A short walk or exercise also helps.</li>
+</ol>
+
+<h2>Memory hooks</h2>
+<div class="box">
+<p><b>6 pillars:</b> “Only Smart Robots Perform Cost Savings”: Operational Excellence, Security, Reliability, Performance Efficiency, Cost Optimization, Sustainability.</p>
+<p><b>CAF:</b> “Big People Get Plenty of Sleep Often”: Business, People, Governance, Platform, Security, Operations.</p>
+<p><b>Security:</b> GuardDuty is the guard watching for threats, Inspector checks for weaknesses, Macie finds personal data in S3.</p>
+<p><b>Audit:</b> CloudTrail asks “who did it?”, CloudWatch “how is it running?”, Config “what changed?”.</p>
+<p><b>Support (current names):</b> Basic, Business Support+, Enterprise, Unified Operations.</p>
+</div>
+
+<h2>30 days</h2>
+<ul>
+<li>Days 1–6: cloud concepts and billing. Days 7–13: security.</li>
+<li>Days 14–22: technology and services. Day 23: full 65-question mock.</li>
+<li>Days 24–28: fix weak areas, with full mocks on days 25 and 27.</li>
+<li>Days 29–30: light recall, sleep, exam.</li>
+</ul>
+
+<h2>Scenario mock: timed, about 83 seconds per question</h2>
+<p><small>Original practice questions, not real exam questions. No feedback until you submit.</small></p>
+<p><button id="start">Start mock</button><button id="review">Review due misses</button></p>
+<div id="bar" aria-live="polite"></div>
+<div id="quiz"></div>
+</main>
+<script>
+let Q=[];
+const $=id=>document.getElementById(id),mix=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+const load=()=>{try{return JSON.parse(localStorage.getItem('clfmiss'))||{}}catch(e){return{}}};
+let miss=load(),set=[],timer;
+function run(ids,timed){clearInterval(timer);set=mix(ids);const q=$('quiz');q.innerHTML='';
+if(!set.length){$('bar').textContent='Nothing is due today. Take the mock or come back tomorrow.';return}
+set.forEach((i,n)=>{const [d,t,c,w]=Q[i],f=document.createElement('fieldset');f.innerHTML=`<legend>${n+1}. ${t}</legend>`+mix([...c,...w]).map(o=>`<label><input type="${c.length>1?'checkbox':'radio'}" name="q${i}" value="${o}"> ${o}</label>`).join('');f.id='f'+i;q.append(f)});
+const b=document.createElement('button');b.textContent='Submit answers';b.onclick=grade;q.append(b);
+$('bar').textContent='';if(timed){const end=Date.now()+set.length*83000,tick=()=>{const s=Math.max(0,Math.round((end-Date.now())/1000));$('bar').textContent=`Time left ${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;if(!s)grade()};tick();timer=setInterval(tick,1000)}$('bar').scrollIntoView()}
+function grade(){clearInterval(timer);let score=0;const by={},day=864e5,gaps=[1,3,7,14];
+set.forEach(i=>{const [d,,c,,why]=Q[i],f=$('f'+i),p=[...f.querySelectorAll('input:checked')].map(x=>x.value),ok=p.length===c.length&&c.every(x=>p.includes(x));
+by[d]=by[d]||[0,0];by[d][1]++;if(ok){score++;by[d][0]++}
+const m=miss[i];if(!ok)miss[i]={step:0,due:Date.now()+day};else if(m&&m.due<=Date.now()){m.step++;if(m.step>3)delete miss[i];else m.due=Date.now()+gaps[m.step]*day}
+f.disabled=true;f.insertAdjacentHTML('beforeend',`<p class="${ok?'ok':'no'}">${ok?'Correct.':'Answer: '+c.join(' and ')+'.'} ${why}</p>`)});
+try{localStorage.setItem('clfmiss',JSON.stringify(miss))}catch(e){}
+$('quiz').lastElementChild.previousElementSibling&&$('quiz').querySelector(':scope>button').remove();
+$('bar').textContent=`Score ${score}/${set.length}. `+Object.entries(by).map(([k,v])=>`${k} ${v[0]}/${v[1]}`).join(', ');$('bar').scrollIntoView()}
+const get=u=>fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()});
+$('start').disabled=$('review').disabled=true;
+get('questions.json').then(d=>{Q=d;$('start').disabled=$('review').disabled=false}).catch(()=>$('bar').textContent='Could not load questions.json.');
+get('updates.json').then(d=>{if(d.guide)$('guide').textContent=d.guide==='1.3'?'Exam guide 1.3, no newer version found.':'Exam guide '+d.guide+' found. Review your notes.'}).catch(()=>{});
+$('start').onclick=()=>run(Q.map((_,i)=>i),true);
+$('review').onclick=()=>run(Object.keys(miss).filter(i=>Q[i]&&miss[i].due<=Date.now()).map(Number),false);
+</script></body></html>

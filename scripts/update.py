@@ -11,6 +11,16 @@ KW = {
  "Technology": ["ec2","lambda","s3","ebs","efs","rds","aurora","dynamodb","elasticache","redshift","vpc","cloudfront","route 53","direct connect","bedrock","sagemaker","athena","eks","ecs","fargate","cloudformation","sqs","sns","fsx","glue","kinesis","api gateway","elastic load balancing"],
 }
 PER_DOMAIN = 5
+GUIDE = "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/clf-02-revisions.html"
+
+def guide_version():
+    try:
+        text = re.sub(r"<[^>]+>", " ", fetch(GUIDE).decode("utf-8", "ignore"))
+        found = re.findall(r"\b(\d\.\d)\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)\b", text)
+        return max(found) if found else None
+    except Exception as e:
+        print("guide check failed:", e)
+        return None
 
 def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": "clf-c02-study-page/1.0"})
@@ -47,7 +57,7 @@ def main():
         if count.get(i["domain"], 0) < PER_DOMAIN:
             keep.append(i)
             count[i["domain"]] = count.get(i["domain"], 0) + 1
-    data = {"updated": datetime.datetime.utcnow().date().isoformat(), "items": keep}
+    data = {"updated": datetime.datetime.utcnow().date().isoformat(), "items": keep, "guide": guide_version()}
     with open("updates.json", "w", encoding="utf-8") as f:
         json.dump(data, f, indent=1, ensure_ascii=False)
     print(len(keep), "items written")

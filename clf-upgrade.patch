@@ -1,0 +1,239 @@
+From 2566d36a31b2aabcf8122db22d6bf50f8b865b24 Mon Sep 17 00:00:00 2001
+From: study <study@example.com>
+Date: Wed, 23 Dec 2026 06:12:23 +0000
+Subject: [PATCH] Add memory and mock lab, update policy, exam guide watch
+
+---
+ UPDATE_POLICY.md  | 18 +++++++++++
+ index.html        |  6 ++--
+ lab.html          | 82 +++++++++++++++++++++++++++++++++++++++++++++++
+ questions.json    | 40 +++++++++++++++++++++++
+ scripts/update.py | 12 ++++++-
+ 5 files changed, 154 insertions(+), 4 deletions(-)
+ create mode 100644 UPDATE_POLICY.md
+ create mode 100644 lab.html
+ create mode 100644 questions.json
+
+diff --git a/UPDATE_POLICY.md b/UPDATE_POLICY.md
+new file mode 100644
+index 0000000..05f0ddc
+--- /dev/null
++++ b/UPDATE_POLICY.md
+@@ -0,0 +1,18 @@
++# Update policy
++
++## Daily, automatic (03:00 UTC, .github/workflows/update.yml)
++- Refresh AWS releases in updates.json.
++- Check the CLF-C02 exam guide version.
++
++## Weekly, by hand
++- Check that the workflow runs are green.
++- If a new guide version appears, review notes and questions, then change '1.3' in lab.html.
++
++## Rules
++- Notes and questions are never changed automatically. Verify against AWS documentation first.
++- New releases are news, not exam topics, unless the exam guide lists them.
++- No exam dumps. Write original questions only.
++
++## Add a question (append to the end of questions.json)
++["Domain","Question",["correct"],["wrong","wrong","wrong"],"Why"]
++Append only: saved review history uses the question position.
+diff --git a/index.html b/index.html
+index 5f3e9a2..40af859 100644
+--- a/index.html
++++ b/index.html
+@@ -49,7 +49,7 @@ footer{margin-top:30px;color:var(--muted);font-size:.85rem}
+ </style>
+ </head>
+ <body>
+-<div id="tb"><span class="stamp" id="rfs">Loading...</span><button class="tbb" id="rf">↻ Refresh</button></div>
++<div id="tb"><span class="stamp" id="rfs">Loading...</span><a class="tbb" href="lab.html">Memory and mock lab</a><button class="tbb" id="rf">↻ Refresh</button></div>
+ <main>
+ <h1>☁️ AWS Cloud Practitioner (CLF-C02)<br>30-Day Study Plan</h1>
+ <p class="sub">Free resources only: practice quizzes, flashcards and a GitHub notes repo, in a daily order.</p>
+@@ -175,7 +175,7 @@ footer{margin-top:30px;color:var(--muted);font-size:.85rem}
+ <li><b>Shared responsibility:</b> AWS = security OF the cloud: physical data centers, hardware and its maintenance, networking infrastructure, hypervisor. Customer = security IN the cloud: user data, passwords and access, IAM permissions, data encryption configuration, OS updates on EC2. EC2 needs more customer management than Lambda.</li>
+ <li><b>Concept to term:</b> pay only for what you use = pay-as-you-go; add resources as demand grows = scalability; automatically adjust = elasticity; multiple locations for reliability = high availability; recover after a disaster = disaster recovery; spend less = cost savings; move from on premises to AWS = cloud migration.</li>
+ <li><b>Global infrastructure:</b> Region (geographic area), Availability Zone (one or more data centers), Edge location (deliver content closer to users).</li>
+-<li><b>Support plans:</b> Basic, Developer, Business, Enterprise, Unified Operations. Also know AWS Support Center and AWS Health Dashboard. AWS has renamed plans recently, so confirm the current list on AWS.</li>
++<li><b>Support plans:</b> Basic, Business Support+, Enterprise, Unified Operations. Also know AWS Support Center and AWS Health Dashboard. AWS has renamed plans recently, so confirm the current list on AWS.</li>
+ <li><b>Well-Architected (O-S-R-P-C-S):</b> Operational Excellence, Security, Reliability, Performance Efficiency, Cost Optimization, Sustainability. Also study the Cloud Adoption Framework (CAF).</li>
+ <li><b>7 Rs:</b> Rehost (move without major changes), Replatform (small optimizations), Refactor (redesign), Repurchase (different product), Retire (remove), Retain (keep as is), Relocate (move infrastructure to another environment).</li>
+ </ul></details>
+@@ -194,7 +194,7 @@ footer{margin-top:30px;color:var(--muted);font-size:.85rem}
+ <li><b>Other in-scope services (3.7, 3.8):</b> Connect (contact center), SES (email), Activate (startup program), IQ (find AWS experts), Managed Services (AWS operates your environment), AppConfig (feature and configuration management), CodeArtifact, CodeBuild, CodeCommit, CodeDeploy, CodePipeline, CodeStar, X-Ray, AppStream 2.0 (stream apps), WorkSpaces (virtual desktops), WorkSpaces Web (secure browser), Amplify (web and mobile apps), AppSync (GraphQL), Device Farm (test on real devices), IoT Core, IoT Greengrass, Control Tower, Service Catalog, Launch Wizard, License Manager, Resource Groups and Tag Editor, Data Exchange, OpenSearch Service, MSK.</li>
+ <li><b>Pricing (4.1):</b> Reserved Instances come as Standard or Convertible (Convertible lets you change attributes). In AWS Organizations, Reserved Instance and Savings Plans discounts can be shared across accounts. Inbound data transfer is free; outbound to the internet and between Regions is charged. Storage price depends on the class or tier.</li>
+ <li><b>Billing tools (4.2):</b> Budgets, Cost Explorer, Billing Conductor (custom billing groups), Pricing Calculator, Cost and Usage Report. Cost allocation tags are AWS-generated or user-defined, and must be activated to appear in billing reports.</li>
+-<li><b>Support and resources (4.3):</b> Basic (customer service and communities), Developer, Business, Enterprise On-Ramp, Enterprise. AWS has introduced newer plan names recently, so confirm the current list. Also know Trusted Advisor, Health Dashboard and Health API, Support Center, re:Post, Knowledge Center, Prescriptive Guidance, whitepapers and blogs, Professional Services, Solutions Architects, Partner Network (software vendors and system integrators) and Marketplace.</li>
++<li><b>Support and resources (4.3):</b> Basic (customer service and communities), Business Support+, Enterprise, Unified Operations. AWS has introduced newer plan names recently, so confirm the current list. Also know Trusted Advisor, Health Dashboard and Health API, Support Center, re:Post, Knowledge Center, Prescriptive Guidance, whitepapers and blogs, Professional Services, Solutions Architects, Partner Network (software vendors and system integrators) and Marketplace.</li>
+ <li><b>Out of scope (do not study):</b> GameLift, Elemental media services, Interactive Video Service, RoboMaker. Out-of-scope tasks: coding, architecture design, troubleshooting, implementation, load testing.</li>
+ </ul></details>
+ 
+diff --git a/lab.html b/lab.html
+new file mode 100644
+index 0000000..95ce99a
+--- /dev/null
++++ b/lab.html
+@@ -0,0 +1,82 @@
++<!doctype html>
++<html lang="en"><head><meta charset="utf-8">
++<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
++<title>CLF-C02 Memory and Mock Lab</title>
++<meta name="claude:search" content="A study page for the AWS Cloud Practitioner CLF-C02 exam with a memory routine, mnemonics, a 30-day plan and a timed 20-question scenario mock. Missed questions come back for spaced review.">
++<style>
++:root{--bg:#f3f6fb;--card:#fff;--ink:#172238;--mute:#56627a;--line:#cfd8e8;--acc:#2b50c8;--ok:#17734a;--no:#b02a37;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
++@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101828;--card:#1a2438;--ink:#e8edf8;--mute:#a7b3cc;--line:#344260;--acc:#8fa8ff;--ok:#66d19e;--no:#ff8b95;color-scheme:dark}}
++:root[data-theme=dark]{--bg:#101828;--card:#1a2438;--ink:#e8edf8;--mute:#a7b3cc;--line:#344260;--acc:#8fa8ff;--ok:#66d19e;--no:#ff8b95;color-scheme:dark}
++body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
++main{max-width:44rem;margin:auto;padding:1.25rem}
++h1{line-height:1.15}h2{margin-top:2.2rem}
++li{margin:.35rem 0}
++fieldset,.box{background:var(--card);border:1px solid var(--line);border-radius:8px;margin:0 0 1rem;padding:1rem}
++legend{font-weight:600;float:left;width:100%;padding:0;margin-bottom:.5rem}
++label{display:block;clear:both;padding:.3rem 0}
++button{font:inherit;padding:.6rem 1rem;border:0;border-radius:6px;background:var(--acc);color:var(--bg);cursor:pointer;margin:0 .4rem .5rem 0}
++#bar{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:.5rem 0;font-weight:600}
++.ok{color:var(--ok)}.no{color:var(--no)}small{color:var(--mute)}
++</style></head><body><main>
++<h1>CLF-C02 memory and mock lab</h1>
++<p><a href="index.html">Back to the study plan</a> <small id="guide"></small></p>
++<p>Read a topic once, then spend most of your time pulling it out of your memory.</p>
++
++<h2>Daily memory loop</h2>
++<ol>
++<li><b>Recall first (10 min).</b> On a blank page, write yesterday’s topic. Then check the gaps.</li>
++<li><b>Learn (30 min).</b> One topic. Draw it as a picture, for example a VPC with its subnets and gateways.</li>
++<li><b>Explain (10 min).</b> Teach it aloud in simple words and say why each service fits.</li>
++<li><b>Mix (30 min).</b> Practice today’s topic with older ones, so you learn to tell them apart.</li>
++<li><b>Review misses (10 min)</b> after 1, 3, 7 and 14 days.</li>
++<li><b>Sleep 7–9 hours.</b> Memory is consolidated during sleep. A short walk or exercise also helps.</li>
++</ol>
++
++<h2>Memory hooks</h2>
++<div class="box">
++<p><b>6 pillars:</b> “Only Smart Robots Perform Cost Savings”: Operational Excellence, Security, Reliability, Performance Efficiency, Cost Optimization, Sustainability.</p>
++<p><b>CAF:</b> “Big People Get Plenty of Sleep Often”: Business, People, Governance, Platform, Security, Operations.</p>
++<p><b>Security:</b> GuardDuty is the guard watching for threats, Inspector checks for weaknesses, Macie finds personal data in S3.</p>
++<p><b>Audit:</b> CloudTrail asks “who did it?”, CloudWatch “how is it running?”, Config “what changed?”.</p>
++<p><b>Support (current names):</b> Basic, Business Support+, Enterprise, Unified Operations.</p>
++</div>
++
++<h2>30 days</h2>
++<ul>
++<li>Days 1–6: cloud concepts and billing. Days 7–13: security.</li>
++<li>Days 14–22: technology and services. Day 23: full 65-question mock.</li>
++<li>Days 24–28: fix weak areas, with full mocks on days 25 and 27.</li>
++<li>Days 29–30: light recall, sleep, exam.</li>
++</ul>
++
++<h2>Scenario mock: timed, about 83 seconds per question</h2>
++<p><small>Original practice questions, not real exam questions. No feedback until you submit.</small></p>
++<p><button id="start">Start mock</button><button id="review">Review due misses</button></p>
++<div id="bar" aria-live="polite"></div>
++<div id="quiz"></div>
++</main>
++<script>
++let Q=[];
++const $=id=>document.getElementById(id),mix=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
++const load=()=>{try{return JSON.parse(localStorage.getItem('clfmiss'))||{}}catch(e){return{}}};
++let miss=load(),set=[],timer;
++function run(ids,timed){clearInterval(timer);set=mix(ids);const q=$('quiz');q.innerHTML='';
++if(!set.length){$('bar').textContent='Nothing is due today. Take the mock or come back tomorrow.';return}
++set.forEach((i,n)=>{const [d,t,c,w]=Q[i],f=document.createElement('fieldset');f.innerHTML=`<legend>${n+1}. ${t}</legend>`+mix([...c,...w]).map(o=>`<label><input type="${c.length>1?'checkbox':'radio'}" name="q${i}" value="${o}"> ${o}</label>`).join('');f.id='f'+i;q.append(f)});
++const b=document.createElement('button');b.textContent='Submit answers';b.onclick=grade;q.append(b);
++$('bar').textContent='';if(timed){const end=Date.now()+set.length*83000,tick=()=>{const s=Math.max(0,Math.round((end-Date.now())/1000));$('bar').textContent=`Time left ${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;if(!s)grade()};tick();timer=setInterval(tick,1000)}$('bar').scrollIntoView()}
++function grade(){clearInterval(timer);let score=0;const by={},day=864e5,gaps=[1,3,7,14];
++set.forEach(i=>{const [d,,c,,why]=Q[i],f=$('f'+i),p=[...f.querySelectorAll('input:checked')].map(x=>x.value),ok=p.length===c.length&&c.every(x=>p.includes(x));
++by[d]=by[d]||[0,0];by[d][1]++;if(ok){score++;by[d][0]++}
++const m=miss[i];if(!ok)miss[i]={step:0,due:Date.now()+day};else if(m&&m.due<=Date.now()){m.step++;if(m.step>3)delete miss[i];else m.due=Date.now()+gaps[m.step]*day}
++f.disabled=true;f.insertAdjacentHTML('beforeend',`<p class="${ok?'ok':'no'}">${ok?'Correct.':'Answer: '+c.join(' and ')+'.'} ${why}</p>`)});
++try{localStorage.setItem('clfmiss',JSON.stringify(miss))}catch(e){}
++$('quiz').lastElementChild.previousElementSibling&&$('quiz').querySelector(':scope>button').remove();
++$('bar').textContent=`Score ${score}/${set.length}. `+Object.entries(by).map(([k,v])=>`${k} ${v[0]}/${v[1]}`).join(', ');$('bar').scrollIntoView()}
++const get=u=>fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()});
++$('start').disabled=$('review').disabled=true;
++get('questions.json').then(d=>{Q=d;$('start').disabled=$('review').disabled=false}).catch(()=>$('bar').textContent='Could not load questions.json.');
++get('updates.json').then(d=>{if(d.guide)$('guide').textContent=d.guide==='1.3'?'Exam guide 1.3, no newer version found.':'Exam guide '+d.guide+' found. Review your notes.'}).catch(()=>{});
++$('start').onclick=()=>run(Q.map((_,i)=>i),true);
++$('review').onclick=()=>run(Object.keys(miss).filter(i=>Q[i]&&miss[i].due<=Date.now()).map(Number),false);
++</script></body></html>
+diff --git a/questions.json b/questions.json
+new file mode 100644
+index 0000000..e97d21d
+--- /dev/null
++++ b/questions.json
+@@ -0,0 +1,40 @@
++[["Concepts","A retailer’s traffic triples during sales. Capacity must grow and shrink automatically. Which benefit is this?",["Elasticity"],
++["Durability","Data sovereignty","Fault isolation"],"Elasticity adds and removes capacity to match demand."],
++["Concepts","An app must stay available if one data center group fails, within one Region. What should the company do?",["Deploy across multiple Availability Zones"],
++["Use one larger EC2 instance","Add an edge location","Use Dedicated Hosts"],"Availability Zones are isolated from each other."],
++["Concepts","Which Well-Architected pillar focuses on recovering from failures?",["Reliability"],
++["Sustainability","Performance Efficiency","Operational Excellence"],"Reliability covers recovery and meeting demand."],
++["Concepts","A company moves VMs to AWS with no code changes. Which strategy is this?",["Rehost"],
++["Refactor","Repurchase","Retire"],"Rehost is lift and shift."],
++["Security","Which tasks are the customer’s responsibility for EC2? (Choose TWO)",["Patch the guest operating system","Configure security groups"],
++["Maintain physical hardware","Patch the hypervisor","Secure the data center"],"You secure what you put in the cloud."],
++["Security","An EC2 application needs to read S3 without stored keys. What should be used?",["An IAM role"],
++["Root access keys","A shared IAM user","A security group"],"Roles give temporary credentials."],
++["Security","Who deleted a resource last Tuesday? Which service shows this?",["AWS CloudTrail"],
++["Amazon Inspector","AWS Artifact","AWS Budgets"],"CloudTrail records API activity."],
++["Security","Which service finds personal data stored in S3?",["Amazon Macie"],
++["Amazon GuardDuty","AWS Shield","AWS KMS"],"Macie discovers sensitive data."],
++["Security","An auditor asks for AWS compliance reports. Where do you get them?",["AWS Artifact"],
++["AWS Config","Trusted Advisor","Amazon Detective"],"Artifact provides AWS reports."],
++["Security","Which service blocks SQL injection against a web application?",["AWS WAF"],
++["AWS Shield Standard","Network ACL","Amazon Macie"],"WAF filters web requests."],
++["Technology","Code runs for 2 minutes when a file is uploaded. No servers should be managed. Which compute fits?",["AWS Lambda"],
++["Amazon EC2","Amazon Lightsail","AWS Outposts"],"Lambda is serverless and event-driven."],
++["Technology","Several Linux instances in different AZs need one shared file system. Which service?",["Amazon EFS"],
++["Amazon EBS","Instance store","S3 Glacier Deep Archive"],"EFS is shared file storage."],
++["Technology","Orders must wait safely until a slower system processes them. Which service?",["Amazon SQS"],
++["Amazon SNS","Amazon Route 53","AWS X-Ray"],"SQS is a queue that decouples systems."],
++["Technology","Global users download images slowly. What reduces latency with caching?",["Amazon CloudFront"],
++["AWS Direct Connect","AWS DataSync","Amazon Redshift"],"CloudFront caches at edge locations."],
++["Technology","Which database is serverless key-value NoSQL?",["Amazon DynamoDB"],
++["Amazon RDS","Amazon Redshift","Amazon Neptune"],"DynamoDB is managed NoSQL."],
++["Technology","Which services can define or deploy infrastructure repeatably from code? (Choose TWO)",["AWS CloudFormation","AWS Cloud Development Kit (CDK)"],
++["Amazon QuickSight","AWS Artifact","Amazon Polly"],"CDK generates CloudFormation templates."],
++["Billing","A batch job can restart after interruption. Which option is most cost-effective?",["Spot Instances"],
++["On-Demand","Dedicated Hosts","Capacity Reservations"],"Spot is cheap but interruptible."],
++["Billing","A team wants an alert before monthly spend exceeds a limit. Which tool?",["AWS Budgets"],
++["Pricing Calculator","AWS Config","Amazon Inspector"],"Budgets sends threshold alerts."],
++["Billing","Before migrating, a company wants to estimate monthly cost. Which tool?",["AWS Pricing Calculator"],
++["Cost Explorer","Cost and Usage Report","CloudTrail"],"The calculator estimates planned use."],
++["Billing","What gives one bill and shared volume discounts across accounts?",["AWS Organizations"],
++["IAM groups","Resource Groups","AWS Marketplace"],"Organizations provides consolidated billing."]]
+\ No newline at end of file
+diff --git a/scripts/update.py b/scripts/update.py
+index a0c5399..19231fa 100644
+--- a/scripts/update.py
++++ b/scripts/update.py
+@@ -11,6 +11,16 @@ KW = {
+  "Technology": ["ec2","lambda","s3","ebs","efs","rds","aurora","dynamodb","elasticache","redshift","vpc","cloudfront","route 53","direct connect","bedrock","sagemaker","athena","eks","ecs","fargate","cloudformation","sqs","sns","fsx","glue","kinesis","api gateway","elastic load balancing"],
+ }
+ PER_DOMAIN = 5
++GUIDE = "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/clf-02-revisions.html"
++
++def guide_version():
++    try:
++        text = re.sub(r"<[^>]+>", " ", fetch(GUIDE).decode("utf-8", "ignore"))
++        found = re.findall(r"\b(\d\.\d)\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)\b", text)
++        return max(found) if found else None
++    except Exception as e:
++        print("guide check failed:", e)
++        return None
+ 
+ def fetch(url):
+     req = urllib.request.Request(url, headers={"User-Agent": "clf-c02-study-page/1.0"})
+@@ -47,7 +57,7 @@ def main():
+         if count.get(i["domain"], 0) < PER_DOMAIN:
+             keep.append(i)
+             count[i["domain"]] = count.get(i["domain"], 0) + 1
+-    data = {"updated": datetime.datetime.utcnow().date().isoformat(), "items": keep}
++    data = {"updated": datetime.datetime.utcnow().date().isoformat(), "items": keep, "guide": guide_version()}
+     with open("updates.json", "w", encoding="utf-8") as f:
+         json.dump(data, f, indent=1, ensure_ascii=False)
+     print(len(keep), "items written")
+-- 
+2.43.0
+

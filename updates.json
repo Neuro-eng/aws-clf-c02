@@ -1,11 +1,47 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "items": [
+  {
+   "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+   "date": "2026-12-22",
+   "domain": "Cloud Concepts"
+  },
+  {
+   "title": "Amazon Cognito now supports shared managed login branding",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
+   "date": "2026-12-22",
+   "domain": "Security"
+  },
+  {
+   "title": "Amazon S3 Files is now available in the AWS European Sovereign Cloud",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
+   "date": "2026-12-22",
+   "domain": "Cloud Concepts"
+  },
+  {
+   "title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
+   "date": "2026-12-22",
+   "domain": "Technology"
+  },
+  {
+   "title": "Amazon RDS Custom now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+   "date": "2026-12-22",
+   "domain": "Technology"
+  },
   {
    "title": "Amazon VPC now supports custom rule limits for individual security groups",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
    "date": "2026-12-21",
    "domain": "Technology"
+  },
+  {
+   "title": "AWS Network Security Manager is now available in AWS GovCloud (US) Regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-security-mgr-govcloud",
+   "date": "2026-12-21",
+   "domain": "Cloud Concepts"
   },
   {
    "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
@@ -20,18 +56,6 @@
    "domain": "Technology"
   },
   {
-   "title": "AWS Storage Gateway now supports LDAPS for Active Directory on S3 File Gateway",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/storage-gateway-ldaps-s3-file-gateway/",
-   "date": "2026-12-21",
-   "domain": "Technology"
-  },
-  {
-   "title": "Amazon SQS now supports up to 100 message attributes",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-sqs-100-message-attributes/",
-   "date": "2026-12-21",
-   "domain": "Technology"
-  },
-  {
    "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
    "date": "2026-12-18",
@@ -40,24 +64,6 @@
   {
    "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
-   "date": "2026-12-18",
-   "domain": "Cloud Concepts"
-  },
-  {
-   "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
-   "date": "2026-12-18",
-   "domain": "Cloud Concepts"
-  },
-  {
-   "title": "Amazon EC2 G7 instances now available in additional Regions",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
-   "date": "2026-12-18",
-   "domain": "Cloud Concepts"
-  },
-  {
-   "title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
    "date": "2026-12-18",
    "domain": "Cloud Concepts"
   },
@@ -84,18 +90,7 @@
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/",
    "date": "2026-12-17",
    "domain": "Security"
-  },
-  {
-   "title": "AWS Security Hub now includes core capabilities at no additional charge",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
-   "date": "2026-12-16",
-   "domain": "Security"
-  },
-  {
-   "title": "AWS Billing and Cost Management now delivers your cost and usage data sooner",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/14/cost-data-delivery-preference/",
-   "date": "2026-12-14",
-   "domain": "Billing"
   }
- ]
+ ],
+ "guide": "1.3"
 }

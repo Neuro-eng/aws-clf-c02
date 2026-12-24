@@ -1,10 +1,46 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "items": [
   {
-   "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
-   "date": "2026-12-22",
+   "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+   "date": "2026-12-23",
+   "domain": "Technology"
+  },
+  {
+   "title": "New AWS experience now places builders in four additional AWS Regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
+   "date": "2026-12-23",
+   "domain": "Cloud Concepts"
+  },
+  {
+   "title": "Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
+   "date": "2026-12-23",
+   "domain": "Technology"
+  },
+  {
+   "title": "Amazon EC2 M9g instances are now available in additional regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
+   "date": "2026-12-23",
+   "domain": "Cloud Concepts"
+  },
+  {
+   "title": "Amazon EC2 C9g instances are now available in additional regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
+   "date": "2026-12-23",
+   "domain": "Cloud Concepts"
+  },
+  {
+   "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+   "date": "2026-12-23",
+   "domain": "Cloud Concepts"
+  },
+  {
+   "title": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/",
+   "date": "2026-12-23",
    "domain": "Cloud Concepts"
   },
   {
@@ -14,58 +50,22 @@
    "domain": "Security"
   },
   {
-   "title": "Amazon S3 Files is now available in the AWS European Sovereign Cloud",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
-   "date": "2026-12-22",
-   "domain": "Cloud Concepts"
-  },
-  {
    "title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
    "date": "2026-12-22",
    "domain": "Technology"
   },
   {
-   "title": "Amazon RDS Custom now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+   "title": "Amazon EC2 C9gd instances are now available in Europe (Stockholm)",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/c9gd-instances-europe-stockholm/",
    "date": "2026-12-22",
    "domain": "Technology"
   },
   {
-   "title": "Amazon VPC now supports custom rule limits for individual security groups",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
-   "date": "2026-12-21",
+   "title": "Amazon EC2 M9gd instances are now available in Europe (Stockholm)",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m9gd-instances-europe-stockholm/",
+   "date": "2026-12-22",
    "domain": "Technology"
-  },
-  {
-   "title": "AWS Network Security Manager is now available in AWS GovCloud (US) Regions",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-security-mgr-govcloud",
-   "date": "2026-12-21",
-   "domain": "Cloud Concepts"
-  },
-  {
-   "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
-   "date": "2026-12-21",
-   "domain": "Technology"
-  },
-  {
-   "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
-   "date": "2026-12-21",
-   "domain": "Technology"
-  },
-  {
-   "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
-   "date": "2026-12-18",
-   "domain": "Cloud Concepts"
-  },
-  {
-   "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
-   "date": "2026-12-18",
-   "domain": "Cloud Concepts"
   },
   {
    "title": "AWS WAF introduces granular IP category labels for anonymization sources",

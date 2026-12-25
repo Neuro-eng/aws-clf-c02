@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "items": [
+  {
+   "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
+   "date": "2026-12-24",
+   "domain": "Cloud Concepts"
+  },
+  {
+   "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+   "date": "2026-12-24",
+   "domain": "Technology"
+  },
   {
    "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
@@ -38,12 +50,6 @@
    "domain": "Cloud Concepts"
   },
   {
-   "title": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/",
-   "date": "2026-12-23",
-   "domain": "Cloud Concepts"
-  },
-  {
    "title": "Amazon Cognito now supports shared managed login branding",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
    "date": "2026-12-22",
@@ -58,12 +64,6 @@
   {
    "title": "Amazon EC2 C9gd instances are now available in Europe (Stockholm)",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/c9gd-instances-europe-stockholm/",
-   "date": "2026-12-22",
-   "domain": "Technology"
-  },
-  {
-   "title": "Amazon EC2 M9gd instances are now available in Europe (Stockholm)",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m9gd-instances-europe-stockholm/",
    "date": "2026-12-22",
    "domain": "Technology"
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "items": [
   {
    "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
@@ -68,14 +68,14 @@
    "domain": "Technology"
   },
   {
-   "title": "AWS IAM Identity Center now supports disabling and enabling users through the Identity Store API",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-store-disable-enable-users/",
+   "title": "AWS WAF introduces granular IP category labels for anonymization sources",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
    "date": "2026-12-18",
    "domain": "Security"
   },
   {
-   "title": "AWS WAF introduces granular IP category labels for anonymization sources",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+   "title": "AWS IAM Identity Center now supports disabling and enabling users through the Identity Store API",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-store-disable-enable-users/",
    "date": "2026-12-18",
    "domain": "Security"
   },

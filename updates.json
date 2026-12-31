@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "items": [
   {
    "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
    "date": "2026-12-29",
    "domain": "Technology"
+  },
+  {
+   "title": "Amazon WorkSpaces now supports Identity and Access Management (IAM) roles for WorkSpaces Personal",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal/",
+   "date": "2026-12-29",
+   "domain": "Security"
   },
   {
    "title": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
@@ -82,12 +88,6 @@
   {
    "title": "Amazon CloudWatch now supports AWS Config configuration items",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
-   "date": "2026-12-17",
-   "domain": "Security"
-  },
-  {
-   "title": "AWS WAF now detects Agentic Offensive Framework infrastructure",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/",
    "date": "2026-12-17",
    "domain": "Security"
   }

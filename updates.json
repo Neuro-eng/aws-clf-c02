@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "items": [
+  {
+   "title": "Kimi K3.2 Flash now available on Amazon Bedrock",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/",
+   "date": "2026-12-30",
+   "domain": "Technology"
+  },
   {
    "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
@@ -44,12 +50,6 @@
    "domain": "Cloud Concepts"
   },
   {
-   "title": "Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
-   "date": "2026-12-23",
-   "domain": "Technology"
-  },
-  {
    "title": "Amazon EC2 M9g instances are now available in additional regions",
    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
    "date": "2026-12-23",
@@ -74,14 +74,14 @@
    "domain": "Security"
   },
   {
-   "title": "AWS WAF introduces granular IP category labels for anonymization sources",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+   "title": "AWS IAM Identity Center now supports disabling and enabling users through the Identity Store API",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-store-disable-enable-users/",
    "date": "2026-12-18",
    "domain": "Security"
   },
   {
-   "title": "AWS IAM Identity Center now supports disabling and enabling users through the Identity Store API",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-store-disable-enable-users/",
+   "title": "AWS WAF introduces granular IP category labels for anonymization sources",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
    "date": "2026-12-18",
    "domain": "Security"
   },
